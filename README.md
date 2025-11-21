@@ -1,9 +1,9 @@
 <<<<<<< HEAD
-# SkinCareTrack 🌟
+# SkinCareTrack 
 
 Aplicación web completa para registrar y trackear hábitos de cuidado de la piel.
 
-## 🚀 Inicio Rápido
+##  Inicio Rápido
 
 ### Backend (Puerto 4000)
 
@@ -39,7 +39,7 @@ O usa el script proporcionado:
 
 El frontend estará disponible en: **http://localhost:5173**
 
-## 📁 Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```
 skincaretrack/
@@ -57,12 +57,12 @@ skincaretrack/
 └── start-frontend.ps1 # Script para iniciar frontend
 ```
 
-## 🔧 Requisitos
+##  Requisitos
 
 - Node.js (v16 o superior)
 - npm
 
-## 📝 Endpoints del Backend
+##  Endpoints del Backend
 
 - `POST /api/register` - Registro de usuarios
 - `POST /api/login` - Inicio de sesión
@@ -71,13 +71,13 @@ skincaretrack/
 - `PUT /api/entries/:id` - Actualizar entrada (requiere autenticación)
 - `DELETE /api/entries/:id` - Eliminar entrada (requiere autenticación)
 
-## 💡 Notas
+##  Notas
 
 - El frontend actualmente usa **LocalStorage** para persistencia
 - El backend usa **SQLite** como base de datos
 - Para conectar el frontend al backend, necesitarás actualizar los hooks para hacer llamadas a la API
 
-## 🐛 Solución de Problemas
+##  Solución de Problemas
 
 ### El backend no inicia
 
