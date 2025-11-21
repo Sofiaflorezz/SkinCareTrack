@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkinCareTrack 🌟
 
 Aplicación web completa para registrar y trackear hábitos de cuidado de la piel.
@@ -90,3 +91,7 @@ skincaretrack/
 2. Verifica que las dependencias estén instaladas: `npm install --legacy-peer-deps`
 3. Verifica que el puerto 5173 no esté en uso
 
+=======
+# SkinCareTrack
+Sistema de seguimiento de hábitos de skincare
+>>>>>>> 88e39ec275583a8133ff512283e788665fef88f9
