@@ -5,3 +5,4 @@ Write-Host "Directorio: $(Get-Location)" -ForegroundColor Gray
 Write-Host "Ejecutando servidor de desarrollo..." -ForegroundColor Green
 npm run dev
 
+

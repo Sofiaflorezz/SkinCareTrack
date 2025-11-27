@@ -5,3 +5,4 @@ Write-Host "Directorio: $(Get-Location)" -ForegroundColor Gray
 Write-Host "Ejecutando servidor en puerto 4000..." -ForegroundColor Green
 node server.js
 
+

@@ -95,3 +95,4 @@ skincaretrack/
 # SkinCareTrack
 Sistema de seguimiento de hábitos de skincare
 >>>>>>> 88e39ec275583a8133ff512283e788665fef88f9
+
